@@ -2,5 +2,5 @@
 
 
 ## Les futurs développements 
-** Création des classes
-** Liens avec une base de données SQLite
+* Création des classes
+* Liens avec une base de données SQLite
